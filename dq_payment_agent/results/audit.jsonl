@@ -1,0 +1,15 @@
+{"timestamp": "2026-01-04T16:42:05.496467", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525125", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:42:08.328195", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525128", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:42:24.980732", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525144", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:42:37.047833", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525157", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:43:25.990934", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525205", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:54:14.729882", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525854", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:56:39.076857", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767525999", "details": {"composite_dqs": 91.59375, "total_issues": 7, "records_analyzed": 20}}
+{"timestamp": "2026-01-04T16:56:58.977353", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526018", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:57:05.720924", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526025", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:57:15.758219", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526035", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}
+{"timestamp": "2026-01-04T16:58:05.413705", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526085", "details": {"composite_dqs": 91.59375, "total_issues": 7, "records_analyzed": 20}}
+{"timestamp": "2026-01-04T17:02:50.614883", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526370", "details": {"composite_dqs": 91.59375, "total_issues": 7, "records_analyzed": 20}}
+{"timestamp": "2026-01-04T17:03:02.807117", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526382", "details": {"composite_dqs": 91.59375, "total_issues": 7, "records_analyzed": 20}}
+{"timestamp": "2026-01-04T17:04:30.299307", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526470", "details": {"composite_dqs": 91.59375, "total_issues": 7, "records_analyzed": 20}}
+{"timestamp": "2026-01-04T17:06:01.874677", "action": "ASSESSMENT_COMPLETED", "user": "web_ui", "dataset_id": "ds_1767526561", "details": {"composite_dqs": 86.9375, "total_issues": 8, "records_analyzed": 10}}

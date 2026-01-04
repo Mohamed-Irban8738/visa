@@ -1,0 +1,122 @@
+[
+  {
+    "transaction_id": "TXN001",
+    "amount": 150.50,
+    "currency": "USD",
+    "transaction_date": "2026-01-04",
+    "status": "completed",
+    "payer_id": "PAY001",
+    "payee_id": "REC001",
+    "payment_method": "card",
+    "fee": 2.50,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN002",
+    "amount": 250.00,
+    "currency": "USD",
+    "transaction_date": "2026-01-03",
+    "status": "completed",
+    "payer_id": "PAY002",
+    "payee_id": "REC002",
+    "payment_method": "bank_transfer",
+    "fee": 0.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN003",
+    "amount": null,
+    "currency": "EUR",
+    "transaction_date": "2026-01-02",
+    "status": "pending",
+    "payer_id": "PAY003",
+    "payee_id": "REC003",
+    "payment_method": "wallet",
+    "fee": 1.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN004",
+    "amount": 75.25,
+    "currency": "USD",
+    "transaction_date": "2026-01-01",
+    "status": "failed",
+    "payer_id": "PAY004",
+    "payee_id": "REC004",
+    "payment_method": "card",
+    "fee": 0.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN005",
+    "amount": 500.00,
+    "currency": "GBP",
+    "transaction_date": "2025-12-31",
+    "status": "completed",
+    "payer_id": "PAY005",
+    "payee_id": "REC005",
+    "payment_method": "wire",
+    "fee": 10.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN006",
+    "amount": 320.75,
+    "currency": "USD",
+    "transaction_date": "2025-12-30",
+    "status": "completed",
+    "payer_id": "PAY006",
+    "payee_id": "REC006",
+    "payment_method": "ach",
+    "fee": 0.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN007",
+    "amount": -50.00,
+    "currency": "INVALID",
+    "transaction_date": "2025-06-01",
+    "status": "reversed",
+    "payer_id": "PAY007",
+    "payee_id": "PAY007",
+    "payment_method": "unknown",
+    "fee": 15.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN008",
+    "amount": 999.99,
+    "currency": "USD",
+    "transaction_date": "2025-12-29",
+    "status": "processing",
+    "payer_id": "PAY008",
+    "payee_id": "REC008",
+    "payment_method": "card",
+    "fee": 0.50,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN009",
+    "amount": 425.50,
+    "currency": "EUR",
+    "transaction_date": "2025-12-28",
+    "status": "completed",
+    "payer_id": "PAY009",
+    "payee_id": "REC009",
+    "payment_method": "bank_transfer",
+    "fee": 2.00,
+    "tax": 0.00
+  },
+  {
+    "transaction_id": "TXN010",
+    "amount": 180.00,
+    "currency": "USD",
+    "transaction_date": "2025-12-27",
+    "status": "completed",
+    "payer_id": "PAY010",
+    "payee_id": "REC010",
+    "payment_method": "wallet",
+    "fee": 1.50,
+    "tax": 0.00
+  }
+]

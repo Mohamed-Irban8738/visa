@@ -1,0 +1,101 @@
+{
+  "dataset_id": "ds_1767525999",
+  "dataset_name": "payment_transactions_2026",
+  "assessment_timestamp": "2026-01-04T16:56:39.076699",
+  "total_records": 20,
+  "total_fields": 10,
+  "fields_analyzed": [
+    "transaction_id",
+    "amount",
+    "currency",
+    "transaction_date",
+    "status",
+    "payer_id",
+    "payee_id",
+    "payment_method",
+    "fee",
+    "tax"
+  ],
+  "dimension_scores": {
+    "completeness": {
+      "dimension": "completeness",
+      "score": 99.38,
+      "raw_metric": 0.9938,
+      "threshold": 0.95,
+      "passed": true,
+      "issues_count": 0,
+      "explanation": "Dataset has 99% of required fields populated."
+    },
+    "accuracy": {
+      "dimension": "accuracy",
+      "score": 90.0,
+      "raw_metric": 0.9,
+      "threshold": 0.9,
+      "passed": true,
+      "issues_count": 2,
+      "explanation": "90.0% of records pass validation rules."
+    },
+    "consistency": {
+      "dimension": "consistency",
+      "score": 75.0,
+      "raw_metric": 0.75,
+      "threshold": 0.95,
+      "passed": false,
+      "issues_count": 1,
+      "explanation": "75.0% of fields maintain consistent formats."
+    },
+    "timeliness": {
+      "dimension": "timeliness",
+      "score": 95.0,
+      "raw_metric": 0.95,
+      "threshold": 0.8,
+      "passed": true,
+      "issues_count": 1,
+      "explanation": "95.0% of data is within acceptable timeliness SLA."
+    },
+    "uniqueness": {
+      "dimension": "uniqueness",
+      "score": 100.0,
+      "raw_metric": 1.0,
+      "threshold": 0.98,
+      "passed": true,
+      "issues_count": 0,
+      "explanation": "100.0% of records are unique."
+    },
+    "validity": {
+      "dimension": "validity",
+      "score": 90.0,
+      "raw_metric": 0.9,
+      "threshold": 0.95,
+      "passed": false,
+      "issues_count": 2,
+      "explanation": "90.0% of records have valid values."
+    },
+    "integrity": {
+      "dimension": "integrity",
+      "score": 85.0,
+      "raw_metric": 0.85,
+      "threshold": 0.99,
+      "passed": false,
+      "issues_count": 1,
+      "explanation": "85.0% of records maintain data integrity."
+    }
+  },
+  "composite_dqs": 91.59,
+  "overall_rating": "Excellent",
+  "issues_count": 7,
+  "recommendations_count": 4,
+  "metadata": {
+    "weights_used": {
+      "completeness": 0.25,
+      "accuracy": 0.2,
+      "consistency": 0.15,
+      "timeliness": 0.15,
+      "uniqueness": 0.1,
+      "validity": 0.1,
+      "integrity": 0.05
+    },
+    "data_hash": "f3663c014678cf86",
+    "assessment_duration_ms": 0
+  }
+}

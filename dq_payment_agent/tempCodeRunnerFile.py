@@ -1,0 +1,1 @@
+ data = OfflineDataLoader.load_file(temp_path)
